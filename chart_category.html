@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+        <meta name="format-detection" content="telephone=no, address=no, email=no">
+        <title>Pandori</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <span></span>
+        </div><!--//loading-->
+
+        <header>
+            <nav>
+                <a href="javascript:window.history.back();" class="header-prev"></a>
+                <h2>차트분석</h2>
+                <a href="./search.html" class="header-search"></a>
+                <span class="header-menu"></span>
+            </nav>
+        </header><!--//header-->
+
+        <div class="menu-wrap">
+            <div class="menu-box">
+                <a href="./mypage.html" class="menu-mypage"></a>
+                <a href="javascript:;" class="menu-close"></a>
+                <div class="menu-profile">
+                    <img src="./assets/icon/my_user.svg" class="프로필이미지">
+                    <div>
+                        <h3 class="t-bold">홍길동님</h3>
+                        <p>dkfeihhebeu12@gmail.com</p>
+                    </div>
+                </div>
+                <div class="menu-ms">
+                    <h3>이용기간 12개월</h3>
+                    <span>멤버십</span>
+                    <p>2021.03.17 ~ 2021.06.17</p>
+                </div>
+                <img src="./assets/img/banner.png" alt="광고배너" class="menu-banner">
+                <ul>
+                    <li><a href="./main.html">홈</a></li>
+                    <li><a href="./chart_category.html" class="active">차트분석</a></li>
+                    <li><a href="./news_list.html">코인뉴스</a></li>
+                    <li><a href="./lecture_list.html">코인강의</a></li>
+                    <li><a href="./community.html">자유게시판</a></li>
+                    <li><a href="./notice.html">공지사항</a></li>
+                </ul>
+            </div>
+        </div><!--//menu-wrap-->
+
+        <main class="chart_cate box-ftb">
+            <section class="box-tb">
+                <article class="box-lr">
+                    <ul>
+                        <li>
+                            <a href="./chart_detail.html">
+                                <img src="./assets/icon/coin_btc.svg" alt="코인심볼">
+                                <h3>비트코인</h3>
+                                <p>BTC</p>
+                            </a>
+                            <!-- 잠금 해제 -->
+                            <span class="hide"></span>
+                        </li>
+                        <li>
+                            <a href="./chart_detail.html">
+                                <img src="./assets/icon/coin_eth.svg" alt="코인심볼">
+                                <h3>이더리움</h3>
+                                <p>ETH</p>
+                            </a>
+                            <span class="hide"></span>
+                        </li>
+                        <li>
+                            <a href="./chart_detail.html">
+                                <img src="./assets/icon/coin_xrp.svg" alt="코인심볼">
+                                <h3>리플</h3>
+                                <p>XRP</p>
+                            </a>
+                            <span class="hide"></span>
+                        </li>
+                        <li>
+                            <a href="./chart_detail.html">
+                                <img src="./assets/icon/coin_eos.svg" alt="코인심볼">
+                                <h3>이오스</h3>
+                                <p>EOS</p>
+                            </a>
+                            <span class="hide"></span>
+                        </li>
+                        <li>
+                            <a href="javascript:;">
+                                <img src="./assets/icon/coin_bnb.svg" alt="코인심볼">
+                                <h3>바이낸스</h3>
+                                <p>BNB</p>
+                            </a>
+                            <!-- 잠금 상태 -->
+                            <span></span>
+                        </li>
+                        <li>
+                            <a href="javascript:;">
+                                <img src="./assets/icon/coin_uni.svg" alt="코인심볼">
+                                <h3>유니스왑</h3>
+                                <p>UNI</p>
+                            </a>
+                            <span></span>
+                        </li>
+                        <li>
+                            <a href="javascript:;">
+                                <img src="./assets/icon/coin_usdt.svg" alt="코인심볼">
+                                <h3>테더</h3>
+                                <p>USDT</p>
+                            </a>
+                            <span></span>
+                        </li>
+                        <li>
+                            <a href="javascript:;">
+                                <img src="./assets/icon/coin_aave.svg" alt="코인심볼">
+                                <h3>에이브</h3>
+                                <p>AAVE</p>
+                            </a>
+                            <span></span>
+                        </li>
+                    </ul>
+                </article>
+            </section>
+
+            <div class="btn-box btn-fixed">
+                <p>
+                    <span>12개월 멤버십</span>
+                    <span>30% 할인</span>
+                </p>
+                <a href="./member_category.html" class="btn">멤버십 이용권 알아보기</a>
+            </div>
+        </main><!--//chart_cate-->
+
+        <!-- 확인 모달 -->
+        <div class="confirm-modal">
+            <div class="confirm-box">
+                <h3>잠금된 차트분석입니다.</h3>
+                <p>멤버십 이용권을 통해<br>잠금 해제 후 이용해주세요.</p>
+                <div class="confirm-btn full">
+                    <span class="confirm-done">확인</span>
+                </div>
+            </div>
+        </div><!--//confirm-modal-->
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+    <script>
+        $(function(){
+            //잠금 여부
+            $(".chart_cate").on("click", "li", function(){
+                if($(this).children("span").is(":visible")) {
+                    confirmOpen();
+                }
+            });
+        });
+    </script>
+</html>

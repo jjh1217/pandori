@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="clip-main_게시판">
+      <rect width="128" height="128"/>
+    </clipPath>
+  </defs>
+  <g id="main_게시판" clip-path="url(#clip-main_게시판)">
+    <g id="그룹_44" data-name="그룹 44" transform="translate(-428 -429)">
+      <rect id="사각형_68" data-name="사각형 68" width="87" height="104" rx="18" transform="translate(449 445)" fill="#949494"/>
+      <rect id="사각형_69" data-name="사각형 69" width="44" height="17" rx="8.5" transform="translate(470 437)"/>
+      <path id="패스_136" data-name="패스 136" d="M465.521,369.646v8.535s-.111,3.879,4.323,3.879h9.643l36.133-35.69s7.537-7.98-.776-15.3-14.631,1.441-14.631,1.441L465.521,368.87Z" transform="translate(0 143)"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="clip-my_page___Purchase_a_course">
+      <rect width="128" height="128"/>
+    </clipPath>
+  </defs>
+  <g id="my_page___Purchase_a_course" data-name="my page _ Purchase a course" clip-path="url(#clip-my_page___Purchase_a_course)">
+    <g id="그룹_116" data-name="그룹 116">
+      <path id="패스_161" data-name="패스 161" d="M0,0H128V128H0Z" fill="none"/>
+      <rect id="사각형_102" data-name="사각형 102" width="96" height="64" rx="1" transform="translate(16 21)" fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+      <line id="선_195" data-name="선 195" x2="54" transform="translate(37 107)" fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+      <line id="선_196" data-name="선 196" y2="22" transform="translate(48 85)" fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+      <line id="선_197" data-name="선 197" y2="22" transform="translate(80 85)" fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+    </g>
+  </g>
+</svg>

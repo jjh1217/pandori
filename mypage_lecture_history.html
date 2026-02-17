@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+        <meta name="format-detection" content="telephone=no, address=no, email=no">
+        <title>Pandori</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <span></span>
+        </div><!--//loading-->
+
+        <header>
+            <nav>
+                <a href="javascript:window.history.back();" class="header-prev"></a>
+                <h2>코인강의 구매 내역</h2>
+                <a href="./search.html" class="header-search"></a>
+                <span class="header-menu"></span>
+            </nav>
+        </header><!--//header-->
+
+        <div class="menu-wrap">
+            <div class="menu-box">
+                <a href="./mypage.html" class="menu-mypage"></a>
+                <a href="javascript:;" class="menu-close"></a>
+                <div class="menu-profile">
+                    <img src="./assets/icon/my_user.svg" class="프로필이미지">
+                    <div>
+                        <h3 class="t-bold">홍길동님</h3>
+                        <p>dkfeihhebeu12@gmail.com</p>
+                    </div>
+                </div>
+                <div class="menu-ms">
+                    <h3>이용기간 12개월</h3>
+                    <span>멤버십</span>
+                    <p>2021.03.17 ~ 2021.06.17</p>
+                </div>
+                <img src="./assets/img/banner.png" alt="광고배너" class="menu-banner">
+                <ul>
+                    <li><a href="./main.html">홈</a></li>
+                    <li><a href="./chart_category.html">차트분석</a></li>
+                    <li><a href="./news_list.html">코인뉴스</a></li>
+                    <li><a href="./lecture_list.html">코인강의</a></li>
+                    <li><a href="./community.html">자유게시판</a></li>
+                    <li><a href="./notice.html">공지사항</a></li>
+                </ul>
+            </div>
+        </div><!--//menu-wrap-->
+
+        <main class="box-ft">
+            <section class="box-t">
+                <form action="" autocomplete="off" class="box-lr">
+                    <div class="form-group form-search">
+                        <input type="search" placeholder="검색어를 입력해주세요.">
+                        <span></span>
+                        <!-- 
+                            검색 결과 - 있을때
+                            <p class="form-txt">'비트코인' 의 검색 결과가 52개 있습니다.</p>
+
+                            검색 결과 - 없을때
+                            <p class="form-txt">해당 검색 결과가 없습니다.</p>
+                        -->
+                    </div>
+                </form><!--//form-search-->
+            </section>
+
+            <section class="box-tb">
+                <article class="box-lr">
+                    <ul class="pan_filter">
+                        <li>
+                            <h3>총<span class="c-blue">33</span>강의</h3>
+                        </li>
+                        <li>
+                            <p class="filter_tit">최신</p>
+                            <div class="filter_box">
+                                <a href="#" class="line">최신</a>
+                                <a href="#">조회</a>
+                            </div>
+                        </li>
+                    </ul><!--//pan_filter-->
+                    
+                    <ul class="my_lecture">
+                        <li>
+                            <a href="javascript:;" class="my_lectureInfo">
+                                <img src="./assets/img/lecture_history.png" alt="코인강의썸네일">
+                                <div>
+                                    <h4>
+                                        <span>2021.07.02</span>
+                                        <span class="result c-blue">결제 완료</span>
+                                    </h4>
+                                    <h3 class="t-ellip">비트코인, 지루한 횡보! 언제까지 지속될 것 인가! 그것이 문제로다</h3>
+                                    <p>
+                                        <span>강의 기간</span>
+                                        <span class="c-777">2~4개월 (70분)</span>
+                                    </p>
+                                </div>
+                            </a>
+                            <div class="my_lectureBtn">
+                                <span>강의 시청</span>
+                                <a href="./lecture_receipt_card.html">결제 영수증</a>
+                            </div>
+                        </li>
+                        <li>
+                            <a href="javascript:;" class="my_lectureInfo">
+                                <img src="./assets/img/lecture_history.png" alt="코인강의썸네일">
+                                <div>
+                                    <h4>
+                                        <span>2021.01.24</span>
+                                        <span class="result c-blue">결제 완료</span>
+                                    </h4>
+                                    <h3 class="t-ellip">매수는 신중하게 합시다</h3>
+                                    <p>
+                                        <span>강의 기간</span>
+                                        <span class="c-777">1~3개월 (50분)</span>
+                                    </p>
+                                </div>
+                            </a>
+                            <div class="my_lectureBtn">
+                                <span>강의 시청</span>
+                                <a href="./lecture_receipt_account.html">결제 영수증</a>
+                            </div>
+                        </li>
+                        <li>
+                            <a href="javascript:;" class="my_lectureInfo">
+                                <img src="./assets/img/lecture_history.png" alt="코인강의썸네일">
+                                <div>
+                                    <h4>
+                                        <span>2020.12.29</span>
+                                        <!-- 결제 대기 -->
+                                        <span class="result">결제 대기</span>
+                                    </h4>
+                                    <h3 class="t-ellip">상승장인가 속임수인가</h3>
+                                    <p>
+                                        <span>강의 기간</span>
+                                        <span class="c-777">3개월 (60분)</span>
+                                    </p>
+                                </div>
+                            </a>
+                            <div class="my_lectureBtn">
+                                <span>강의 시청</span>
+                                <span>결제 영수증</span>
+                            </div>
+                        </li>
+                    </ul><!--//my_lecture-->
+
+                    <!-- 
+                        목록이 없을 때
+                        my_lecture 숨기고
+                        board_none 보여주기
+
+                        <div class="board_none">
+                            <span class="lecture"></span>
+                            <h3>현재까지 구매한 코인 강의가 없습니다.</h3>
+                            <p>코인 강의를 구매해 보세요.</p>
+                        </div> 
+                    -->
+                </article>
+            </section>
+        </main>
+
+        <!-- 확인 모달 -->
+        <div class="confirm-modal">
+            <div class="confirm-box last">
+                <h3>강의를 시청하시겠습니까?</h3>
+                <p>확인 버튼을 누르시면<br>해당 강의 시청 페이지로 이동합니다.</p>
+                <div class="confirm-btn">
+                    <button type="button" class="confirm-cancel">취소</button>
+                    <a href="./lecture_view.html" class="confirm-done">확인</a>
+                </div>
+            </div>
+            <div class="confirm-box gate">
+                <h3>결제 대기 중인 강의입니다.</h3>
+                <p>결제 대기 중인 강의는<br>결제 완료 후 시청이 가능합니다.</p>
+                <div class="confirm-btn full">
+                    <span class="confirm-done">확인</span>
+                </div>
+            </div>
+        </div><!--//confirm-modal-->
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+    <script>
+        $(function(){
+            $(".my_lectureBtn").on("click", "span", function(){
+                confirmOpen();
+                var result = $(this).closest(".my_lectureBtn").siblings(".my_lectureInfo").find(".result").text();
+                console.log(result)
+                if(result == "결제 완료") {
+                    showLast();
+                } else if(result == "결제 대기") {
+                    showGate();
+                }
+            });
+        });
+    </script>
+</html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="clip-Payment_Method_1">
+      <rect width="128" height="128"/>
+    </clipPath>
+  </defs>
+  <g id="Payment_Method_1" data-name="Payment Method – 1" clip-path="url(#clip-Payment_Method_1)">
+    <g id="그룹_104" data-name="그룹 104" transform="translate(0 128) rotate(-90)">
+      <path id="패스_134" data-name="패스 134" d="M0,0H128V128H0Z" fill="none"/>
+      <path id="패스_135" data-name="패스 135" d="M41,6,9,38,41,70" transform="translate(89 102) rotate(180)" fill="none" stroke="#272727" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+    </g>
+  </g>
+</svg>

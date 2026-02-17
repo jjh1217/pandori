@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+        <meta name="format-detection" content="telephone=no, address=no, email=no">
+        <title>Pandori</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <span></span>
+        </div><!--//loading-->
+
+        <header>
+            <nav>
+                <a href="javascript:window.history.back();" class="header-prev"></a>
+                <h2>회원가입</h2>
+                <a href="./search.html" class="header-search"></a>
+                <span class="header-menu"></span>
+            </nav>
+        </header><!--//header-->
+
+        <div class="menu-wrap">
+            <div class="menu-box">
+                <a href="javascript:;" class="menu-close"></a>
+                <div class="menu-profile">
+                    <img src="./assets/icon/my_user.svg" class="프로필이미지">
+                    <div>
+                        <a href="./login.html">LOGIN</a>
+                        <p>로그아웃 상태입니다.</p>
+                    </div>
+                </div>
+                <img src="./assets/img/banner.png" alt="광고배너" class="menu-banner">
+                <ul>
+                    <li><a href="#">홈</a></li>
+                    <li><a href="#">차트분석</a></li>
+                    <li><a href="#">코인뉴스</a></li>
+                    <li><a href="#">코인강의</a></li>
+                    <li><a href="#">자유게시판</a></li>
+                    <li><a href="#">공지사항</a></li>
+                </ul>
+            </div>
+        </div><!--//menu-wrap-->
+
+        <form action="" autocomplete="off" class="box-ftb" onkeypress="return enterBrakey(event)">
+            <section class="box-tb">
+                <article class="box-lr">
+                    <h2 class="form-tit">
+                        <span class="t-light">엽기팬돌이와 함께</span><br>시작 해볼까요?
+                    </h2>
+                    <div class="form-box">
+                        <!-- 
+                            에러 상태
+                            form-group 에 error 클래스 추가
+                        -->
+                        <div class="form-group user_name">
+                            <input type="text" placeholder="이름">
+                        </div>
+                        <div class="form-group user_email">
+                            <input type="text" placeholder="이메일">
+                            <span class="form-txt c-red">발송된 메일을 통해 인증 확인 후 가입 완료됩니다.</span>
+                        </div>
+                        <div class="form-group user_id">
+                            <input type="text" placeholder="아이디">
+                        </div>
+                        <div class="form-group user_psw">
+                            <input type="password" placeholder="비밀번호">
+                            <button type="button" class="psw-view"></button>
+                        </div>
+                        <div class="form-group user_pswChk">
+                            <input type="password" placeholder="비밀번호 확인">
+                            <button type="button" class="psw-view"></button>
+                        </div>
+                        <div class="form-chk chk_servies">
+                            <label for="chk1">
+                                <span>서비스 약관 동의</span>
+                                <input type="checkbox" id="chk1">
+                            </label>
+                            <a href="./terms_service.html">보기</a>
+                        </div>
+                        <div class="form-chk chk_privacy">
+                            <label for="chk2">
+                                <span>개인정보 수집 및 동의</span>
+                                <input type="checkbox" id="chk2">
+                            </label>
+                            <a href="./terms_privacy.html">보기</a>
+                        </div>
+                    </div><!--//form-box-->
+                </article>
+            </section>
+            
+            <script src='https://www.google.com/recaptcha/api.js'></script>
+            <div class="g-wrap">
+                <div class="g-box">
+                    <div class="g-recaptcha" style="transform-origin: left top;" data-sitekey="6Lc6nQAVAAAAAE734MfFK-KwAaxR5QDbjoVgcuZa"></div>
+                </div>
+            </div>
+
+            <div class="btn-box">
+                <button type="button" class="btn confirm-open">가입하기</button>
+            </div>
+
+            <!-- 에러 메세지 -->
+            <div class="error-wrap">
+                <div>
+                    <span></span>
+                    <p>에러 발생 시 보여주는 에러 메세지입니다.</p>
+                </div>
+            </div><!--//error-wrap-->
+
+            <!-- 확인 모달 -->
+            <div class="confirm-modal">
+                <div class="confirm-box last">
+                    <h3>회원가입을 진행하시겠습니까?</h3>
+                    <p>입력하신 정보로 회원가입이 진행됩니다.<br>입력하신 정보가 맞는지 한번 더 확인해주세요.</p>
+                    <div class="confirm-btn">
+                        <button type="button" class="confirm-cancel">취소</button>
+                        <button type="button" class="confirm-done joinus">확인</button>
+                    </div>
+                </div>
+                <div class="confirm-box gate">
+                    <h3></h3>
+                    <p></p>
+                    <div class="confirm-btn full">
+                        <span class="confirm-done">확인</span>
+                    </div>
+                </div>
+            </div><!--//confirm-modal-->
+        </form>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>

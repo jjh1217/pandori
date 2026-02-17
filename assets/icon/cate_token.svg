@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="clip-main_토큰세일">
+      <rect width="128" height="128"/>
+    </clipPath>
+  </defs>
+  <g id="main_토큰세일" clip-path="url(#clip-main_토큰세일)">
+    <circle id="타원_52" data-name="타원 52" cx="42.5" cy="42.5" r="42.5" transform="translate(33 33)"/>
+    <circle id="타원_51" data-name="타원 51" cx="50.5" cy="50.5" r="50.5" transform="translate(10 8)" fill="#949494"/>
+    <path id="패스_138" data-name="패스 138" d="M1119.748,324.5h-15.6s-1.791.073-1.791,2.728v12.022a1.749,1.749,0,0,0,1.791,2.132h7.565s8.441-.44,8.441,12.277-11.51,10.913-11.51,10.913-7.759-1.19-7.759-5.8" transform="translate(-1050 -286)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="9"/>
+  </g>
+</svg>

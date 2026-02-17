@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+        <meta name="format-detection" content="telephone=no, address=no, email=no">
+        <title>Pandori</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <span></span>
+        </div><!--//loading-->
+
+        <header>
+            <nav>
+                <a href="javascript:window.history.back();" class="header-prev"></a>
+                <h2>내 정보</h2>
+                <a href="./search.html" class="header-search"></a>
+                <span class="header-menu"></span>
+            </nav>
+        </header><!--//header-->
+
+        <div class="menu-wrap">
+            <div class="menu-box">
+                <a href="./mypage.html" class="menu-mypage"></a>
+                <a href="javascript:;" class="menu-close"></a>
+                <div class="menu-profile">
+                    <img src="./assets/icon/my_user.svg" class="프로필이미지">
+                    <div>
+                        <h3 class="t-bold">홍길동님</h3>
+                        <p>dkfeihhebeu12@gmail.com</p>
+                    </div>
+                </div>
+                <div class="menu-ms">
+                    <h3>이용기간 12개월</h3>
+                    <span>멤버십</span>
+                    <p>2021.03.17 ~ 2021.06.17</p>
+                </div>
+                <img src="./assets/img/banner.png" alt="광고배너" class="menu-banner">
+                <ul>
+                    <li><a href="./main.html">홈</a></li>
+                    <li><a href="./chart_category.html">차트분석</a></li>
+                    <li><a href="./news_list.html">코인뉴스</a></li>
+                    <li><a href="./lecture_list.html">코인강의</a></li>
+                    <li><a href="./community.html">자유게시판</a></li>
+                    <li><a href="./notice.html">공지사항</a></li>
+                </ul>
+            </div>
+        </div><!--//menu-wrap-->
+
+        <form action="" autocomplete="off" class="box-ftb" onkeypress="return enterBrakey(event)">
+            <section class="box-tb">
+                <article class="box-lr">
+                    <div class="my_img">
+                        <div class="hide"><img src="" alt="프로필이미지"></div>
+                        <label for="my_img">프로필 사진 설정</label>
+                        <input type="file" id="my_img">
+                    </div><!--//my_img-->
+
+                    <div class="form-box">
+                        <div class="form-share">
+                            <p>
+                                <span class="line">이름</span>
+                                <span>하하호호</span>
+                            </p>
+                        </div>
+                        <div class="form-share">
+                            <p>
+                                <span class="line">이메일</span>
+                                <span class="t-ellip">duqrlfdl12@gmail.com</span>
+                            </p>
+                        </div>
+                        <div class="form-share">
+                            <p>
+                                <span class="line">아이디</span>
+                                <span>vosehfdlfkd123</span>
+                            </p>
+                        </div>
+                        <div class="form-share">
+                            <p>
+                                <span class="line">비밀번호</span>
+                                <span class="t-bold">· · · · · · · · · ·</span>
+                            </p>
+                            <a href="./user_change_psw.html">비밀번호 변경</a>
+                        </div>
+                    </div><!--//form-box-->
+                </article>
+            </section>
+
+            <div class="btn-box">
+                <button type="button" class="btn confirm-open">저장</button>
+            </div>
+        </form>
+
+        <!-- 확인 모달 -->
+        <div class="confirm-modal">
+            <div class="confirm-box last">
+                <h3>프로필을 설정하시겠습니까?</h3>
+                <p>등록하신 이미지로<br>프로필 사진이 설정됩니다.</p>
+                <div class="confirm-btn">
+                    <button type="button" class="confirm-cancel">취소</button>
+                    <button type="button" class="confirm-done my_save">확인</button>
+                </div>
+            </div>
+        </div><!--//confirm-modal-->
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+    <script>
+        $(function(){
+            $(document).on("change", "#my_img", function(){
+                var fileName = $(this).val();
+                var fileId = $(this).attr("id");
+    
+                if(fileName != ""){
+                    var ext = $(this).val().split(".").pop().toLowerCase();
+                    if($.inArray(ext, ["gif","png","jpg","jpeg","doc","docx","xls","xlsx","hwp"]) == -1) {
+                        console.log("등록 할수 없는 파일 확장자입니다.");
+                        return;
+                    }
+                    readURL(this, fileId);
+                    $(".my_img label").html("프로필 사진 수정");
+                }
+            });
+    
+            function readURL(input, fileId) {
+                if (input.files && input.files[0]) {
+                    var reader = new FileReader();
+                    reader.onload = function(e) {
+                        $(".my_img > div img").attr("src", e.target.result);
+                        $(".my_img > div").removeClass("hide");
+                    }
+                    reader.readAsDataURL(input.files[0]);
+                }
+            }
+        });
+    </script>
+</html>

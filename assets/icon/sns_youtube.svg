@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="clip-share_youtube">
+      <rect width="128" height="128"/>
+    </clipPath>
+  </defs>
+  <g id="share_youtube" clip-path="url(#clip-share_youtube)">
+    <circle id="NoPath_-_복사본_6_" data-name="NoPath - 복사본 (6)" cx="56" cy="56" r="56" transform="translate(8 8)" fill="red"/>
+    <path id="다각형_2" data-name="다각형 2" d="M21.5,0,43,38H0Z" transform="translate(87.5 42.5) rotate(90)" fill="#fff"/>
+  </g>
+</svg>

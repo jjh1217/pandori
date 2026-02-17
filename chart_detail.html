@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+        <meta name="format-detection" content="telephone=no, address=no, email=no">
+        <title>Pandori</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <span></span>
+        </div><!--//loading-->
+
+        <header>
+            <nav>
+                <a href="javascript:window.history.back();" class="header-prev"></a>
+                <h2>차트분석</h2>
+                <a href="./search.html" class="header-search"></a>
+                <span class="header-menu"></span>
+            </nav>
+        </header><!--//header-->
+
+        <div class="menu-wrap">
+            <div class="menu-box">
+                <a href="./mypage.html" class="menu-mypage"></a>
+                <a href="javascript:;" class="menu-close"></a>
+                <div class="menu-profile">
+                    <img src="./assets/icon/my_user.svg" class="프로필이미지">
+                    <div>
+                        <h3 class="t-bold">홍길동님</h3>
+                        <p>dkfeihhebeu12@gmail.com</p>
+                    </div>
+                </div>
+                <div class="menu-ms">
+                    <h3>이용기간 12개월</h3>
+                    <span>멤버십</span>
+                    <p>2021.03.17 ~ 2021.06.17</p>
+                </div>
+                <img src="./assets/img/banner.png" alt="광고배너" class="menu-banner">
+                <ul>
+                    <li><a href="./main.html">홈</a></li>
+                    <li><a href="./chart_category.html" class="active">차트분석</a></li>
+                    <li><a href="./news_list.html">코인뉴스</a></li>
+                    <li><a href="./lecture_list.html">코인강의</a></li>
+                    <li><a href="./community.html">자유게시판</a></li>
+                    <li><a href="./notice.html">공지사항</a></li>
+                </ul>
+            </div>
+        </div><!--//menu-wrap-->
+
+        <main class="box-ft">
+            <section class="box-tb">
+                <article class="box-lr">
+                    <div class="pan_detail">
+                        <img src="./assets/img/chart_1.png" alt="컨텐츠이미지">
+                        <h4>차트분석</h4>
+                        <h3>비트코인, 지루한 횡보!</h3>
+                        <p>
+                            데스크로스(death cross). 어감부터 그리 긍정적으로 들리지는
+                            않는 단어다. 그저 긍정적이지 않은 수준을 넘어 실은 상당히
+                            부정적인 단어다.<br><br>
+                            지난 10월 비트코인 시장의 애널리스트들은 비트코인 거래 시장
+                            에서 ‘기술적 분석’이라고 알려진 분석 기법을 통해 데스크로스를
+                            줄곧 예견했다.<br><br>
+                            기술적 분석(technical analysis, TA)이란 과거의 가격 변동과 
+                            거래량이 나온 차트를 분석해 미래의 가격 움직임을 예측하는
+                            기법을 말한다. 패턴을 읽어내 과거의 패턴과 비교·분석하는 방식
+                            이며, 과거의 패턴이 미래에도 반복되리라는 전제로 가격을 예측
+                            하고 수익률을 높이는 것이다.
+                        </p>
+                    </div><!--//pan_detail-->
+                </article>
+            </section>
+
+            <div class="box-line"></div>
+
+            <ul class="reply_box">
+                <li>
+                    <img src="./assets/icon/my_user.svg" alt="프로필이미지">
+                    <h3>대나무가먹고싶어</h3>
+                    <span>21.03.22</span>
+                    <p>좋은 분석 감사합니다 ^.^ 투자 많이 하고있습니다.</p>
+                    <!-- 일반 작성 댓글일 경우 -->
+                    <div class="board_CRUD">
+                        <span class="confirm-open re_report">신고</span>
+                    </div>
+                </li>
+                <li>
+                    <img src="./assets/icon/my_user.svg" alt="프로필이미지">
+                    <h3>난난나</h3>
+                    <span>20.12.22</span>
+                    <p>안녕하세요 아직은 겨울이지만 곧 봄이 옵니다. 날이 풀리면 따뜻해지면서 꽃이 피어납니.</p>
+                    <!-- 본인 작성 댓글일 경우 -->
+                    <div class="board_CRUD">
+                        <span class="re_update">수정</span>
+                        <span class="confirm-open re_del">삭제</span>
+                    </div>
+                </li>
+            </ul><!--//reply_box-->
+        </main>
+
+        <!-- 댓글 등록 -->
+        <form action="" autocomplete="off" class="reply_form reply_insert">
+            <input type="text" placeholder="댓글을 입력해주세요.">
+            <!-- 
+                비로그인 시 input은 숨기고 p태그 보여주기
+                <a href="#" class="c-999 t-center">댓글 작성은 로그인 후 이용 가능합니다.</a>
+            -->
+        </form>
+
+        <!-- 댓글 수정 -->
+        <form action="" autocomplete="off" class="reply_form reply_update">
+            <input type="text" placeholder="댓글을 입력해주세요.">
+            <button type="button"></button>
+        </form>
+
+        <!-- 확인 모달 -->
+        <div class="confirm-modal">
+            <div class="confirm-box last">
+                <h3></h3>
+                <p></p>
+                <div class="confirm-btn">
+                    <button type="button" class="confirm-cancel">취소</button>
+
+                    <!-- 댓글 신고 -->
+                    <a href="#" class="confirm-done re_report">확인</a>
+
+                    <!-- 댓글 삭제 -->
+                    <a href="#" class="confirm-done re_del">확인</a>
+
+                    <!-- 댓글 등록 -->
+                    <button type="button" class="confirm-done re_insert">확인</button>
+
+                    <!-- 댓글 수정 -->
+                    <button type="button" class="confirm-done re_update">확인</button>
+                </div>
+            </div>
+            <div class="confirm-box gate">
+                <h3></h3>
+                <p></p>
+                <div class="confirm-btn full">
+                    <span class="confirm-done">확인</span>
+                </div>
+            </div>
+        </div><!--//confirm-modal-->
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>

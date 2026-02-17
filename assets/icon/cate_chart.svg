@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="clip-main_차트분석">
+      <rect width="128" height="128"/>
+    </clipPath>
+  </defs>
+  <g id="main_차트분석" clip-path="url(#clip-main_차트분석)">
+    <g id="그룹_45" data-name="그룹 45">
+      <rect id="사각형_70" data-name="사각형 70" width="33" height="110" rx="12" transform="translate(85 10)" fill="#949494"/>
+      <rect id="사각형_73" data-name="사각형 73" width="20" height="54" rx="10" transform="translate(44.324 16.276) rotate(45)"/>
+      <rect id="사각형_71" data-name="사각형 71" width="33" height="53" rx="12" transform="translate(48 67)" fill="#949494"/>
+      <rect id="사각형_72" data-name="사각형 72" width="33" height="27" rx="12" transform="translate(11 93)" fill="#949494"/>
+      <path id="다각형_1" data-name="다각형 1" d="M27.7,2.759a4,4,0,0,1,5.61,0L54.034,23.148A4,4,0,0,1,51.229,30H9.771a4,4,0,0,1-2.8-6.852Z" transform="translate(41.54 -10.173) rotate(45)"/>
+    </g>
+  </g>
+</svg>

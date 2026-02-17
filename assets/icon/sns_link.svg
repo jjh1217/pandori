@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="clip-share_link">
+      <rect width="128" height="128"/>
+    </clipPath>
+  </defs>
+  <g id="share_link" clip-path="url(#clip-share_link)">
+    <circle id="타원_13" data-name="타원 13" cx="56" cy="56" r="56" transform="translate(8 8)" fill="#333"/>
+    <g id="그룹_32" data-name="그룹 32" transform="translate(67.496 38.002) rotate(30)">
+      <g id="그룹_31" data-name="그룹 31">
+        <path id="패스_68" data-name="패스 68" d="M21.388,18.046v3.342A10.725,10.725,0,0,1,10.694,32.081h0A10.726,10.726,0,0,1,0,21.387V10.694A10.726,10.726,0,0,1,10.694,0h0" transform="translate(0 18.949)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="6"/>
+        <path id="패스_69" data-name="패스 69" d="M0,14.035V10.694A10.726,10.726,0,0,1,10.694,0h0A10.725,10.725,0,0,1,21.388,10.694V21.387A10.725,10.725,0,0,1,10.694,32.081h0" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="6"/>
+      </g>
+    </g>
+  </g>
+</svg>

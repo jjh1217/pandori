@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+        <meta name="format-detection" content="telephone=no, address=no, email=no">
+        <title>Pandori</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <span></span>
+        </div><!--//loading-->
+
+        <header>
+            <nav>
+                <a href="javascript:window.history.back();" class="header-prev"></a>
+                <h2>마이페이지</h2>
+                <a href="./search.html" class="header-search"></a>
+                <span class="header-menu"></span>
+            </nav>
+        </header><!--//header-->
+
+        <div class="menu-wrap">
+            <div class="menu-box">
+                <a href="./mypage.html" class="menu-mypage"></a>
+                <a href="javascript:;" class="menu-close"></a>
+                <div class="menu-profile">
+                    <img src="./assets/icon/my_user.svg" class="프로필이미지">
+                    <div>
+                        <h3 class="t-bold">홍길동님</h3>
+                        <p>dkfeihhebeu12@gmail.com</p>
+                    </div>
+                </div>
+                <div class="menu-ms">
+                    <h3>이용기간 12개월</h3>
+                    <span>멤버십</span>
+                    <p>2021.03.17 ~ 2021.06.17</p>
+                </div>
+                <img src="./assets/img/banner.png" alt="광고배너" class="menu-banner">
+                <ul>
+                    <li><a href="./main.html">홈</a></li>
+                    <li><a href="./chart_category.html">차트분석</a></li>
+                    <li><a href="./news_list.html">코인뉴스</a></li>
+                    <li><a href="./lecture_list.html">코인강의</a></li>
+                    <li><a href="./community.html">자유게시판</a></li>
+                    <li><a href="./notice.html">공지사항</a></li>
+                </ul>
+            </div>
+        </div><!--//menu-wrap-->
+
+        <main class="box-ft">
+            <section class="box-tb">
+                <article class="box-lr">
+                    <div class="menu-profile">
+                        <img src="./assets/icon/my_user.svg" class="프로필이미지">
+                        <div>
+                            <h3 class="t-bold">홍길동님</h3>
+                            <p>dkfeihhebeu12@gmail.com</p>
+                        </div>
+                        <a href="./mypage_info.html" class="my_info"></a>
+                    </div>
+                    <div class="menu-ms">
+                        <h3>이용기간 12개월</h3>
+                        <span>멤버십 이용 중</span>
+                        <p>2021.03.17 ~ 2021.06.17</p>
+                    </div>
+                    <img src="./assets/img/banner.png" alt="광고배너" class="menu-banner">
+                </article>
+            </section>
+
+            <div class="box-line"></div>
+
+            <section class="box-tb">
+                <article class="box-lr">
+                    <ul class="my_history">
+                        <li><a href="./mypage_lecture_history.html">코인강의 구매 내역</a></li>
+                        <li><a href="./mypage_move.html">나의 활동</a></li>
+                        <li><a href="./mypage_contact.html">1 : 1 문의</a></li>
+                    </ul>
+                </article>
+            </section>
+
+            <div class="my_account">
+                <span class="drop">회원탈퇴</span>
+                <span class="logout">로그아웃</span>
+            </div>
+        </main>
+
+        <!-- 확인 모달 -->
+        <div class="confirm-modal">
+            <div class="confirm-box last">
+                <h3>게시글을 작성 하시겠습니까?</h3>
+                <p>입력하신 내용으로 게시글이<br>등록됩니다.</p>
+                <div class="confirm-btn">
+                    <button type="button" class="confirm-cancel">취소</button>
+                    
+                    <!-- 회원탈퇴 -->
+                    <a href="./main.html" class="confirm-done drop">확인</a>
+
+                    <!-- 로그아웃 -->
+                    <a href="./main.html" class="confirm-done logout">확인</a>
+                </div>
+            </div>
+        </div><!--//confirm-modal-->
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+    <script>
+        $(function(){
+            //탈퇴, 로그아웃
+            $(".my_account").on("click", "span", function(){
+                confirmOpen();
+                $(".confirm-done").hide();
+                if($(this).hasClass("drop")) {
+                    $(".confirm-btn .drop").show();
+                    $(".confirm-box h3").html("회원을 탈퇴 하시겠습니까?");
+                    $(".confirm-box p").html("탈퇴 시 복구는 불가능하며<br>기존 정보가 모두 삭제됩니다.");
+                } else if($(this).hasClass("logout")) {
+                    $(".confirm-btn .logout").show();
+                    $(".confirm-box h3").html("로그아웃 하시겠습니까?");
+                    $(".confirm-box p").html("메인 화면으로 이동합니다.<br>감사합니다.");
+                }
+            });
+        });
+    </script>
+</html>

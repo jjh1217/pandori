@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="clip-board_search">
+      <rect width="128" height="128"/>
+    </clipPath>
+  </defs>
+  <g id="board_search" clip-path="url(#clip-board_search)">
+    <g id="그룹_6" data-name="그룹 6" transform="translate(-54 43)">
+      <path id="패스_14" data-name="패스 14" d="M0,0H128V128H0Z" transform="translate(182 -43) rotate(90)" fill="rgba(0,0,0,0)"/>
+      <g id="그룹_5" data-name="그룹 5" transform="translate(82.215 -23.183)">
+        <g id="타원_49" data-name="타원 49" fill="none" stroke="#999" stroke-width="6">
+          <circle cx="37.333" cy="37.333" r="37.333" stroke="none"/>
+          <circle cx="37.333" cy="37.333" r="34.333" fill="none"/>
+        </g>
+        <line id="선_145" data-name="선 145" x2="18.764" y2="18.764" transform="translate(56.769 65.451)" fill="none" stroke="#999" stroke-linecap="round" stroke-width="6"/>
+      </g>
+    </g>
+  </g>
+</svg>

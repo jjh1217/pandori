@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+        <meta name="format-detection" content="telephone=no, address=no, email=no">
+        <title>Pandori</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <span></span>
+        </div><!--//loading-->
+
+        <header>
+            <nav>
+                <a href="javascript:window.history.back();" class="header-prev"></a>
+                <h2>1 : 1 문의</h2>
+                <a href="./search.html" class="header-search"></a>
+                <span class="header-menu"></span>
+            </nav>
+        </header><!--//header-->
+
+        <div class="menu-wrap">
+            <div class="menu-box">
+                <a href="./mypage.html" class="menu-mypage"></a>
+                <a href="javascript:;" class="menu-close"></a>
+                <div class="menu-profile">
+                    <img src="./assets/icon/my_user.svg" class="프로필이미지">
+                    <div>
+                        <h3 class="t-bold">홍길동님</h3>
+                        <p>dkfeihhebeu12@gmail.com</p>
+                    </div>
+                </div>
+                <div class="menu-ms">
+                    <h3>이용기간 12개월</h3>
+                    <span>멤버십</span>
+                    <p>2021.03.17 ~ 2021.06.17</p>
+                </div>
+                <img src="./assets/img/banner.png" alt="광고배너" class="menu-banner">
+                <ul>
+                    <li><a href="./main.html">홈</a></li>
+                    <li><a href="./chart_category.html">차트분석</a></li>
+                    <li><a href="./news_list.html">코인뉴스</a></li>
+                    <li><a href="./lecture_list.html">코인강의</a></li>
+                    <li><a href="./community.html">자유게시판</a></li>
+                    <li><a href="./notice.html">공지사항</a></li>
+                </ul>
+            </div>
+        </div><!--//menu-wrap-->
+
+        <main class="box-ft">
+            <section class="box-t">
+                <form action="" autocomplete="off" class="box-lr">
+                    <div class="form-group form-search">
+                        <input type="search" placeholder="검색어를 입력해주세요.">
+                        <span></span>
+                        <!-- 
+                            검색 결과 - 있을때
+                            <p class="form-txt">'비트코인' 의 검색 결과가 52개 있습니다.</p>
+
+                            검색 결과 - 없을때
+                            <p class="form-txt">해당 검색 결과가 없습니다.</p>
+                        -->
+                    </div>
+                </form><!--//form-search-->
+            </section>
+
+            <section class="box-tb">
+                <article class="box-lr">
+                    <ul class="pan_filter">
+                        <li>
+                            <h3>총<span class="c-blue">33</span>건</h3>
+                        </li>
+                        <li>
+                            <p class="filter_tit">전체</p>
+                            <div class="filter_box">
+                                <a href="#" class="line">전체</a>
+                                <a href="#">인기</a>
+                            </div>
+                        </li>
+                    </ul><!--//pan_filter-->
+                    
+                    <ul class="board_list">
+                        <li>
+                            <a href="./mypage_contact_detail.html">
+                                <h3>코인 관련 질문 드립니다!</h3>
+                                <p><span>21.03.28</span></p>
+                                <!-- 답변 대기 -->
+                                <span class="state">대기</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./mypage_contact_detail.html">
+                                <h3>BTC 얼마나 오를까요?</h3>
+                                <p><span>21. 02. 12</span></p>
+                                <span class="state">대기</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./mypage_contact_detail.html">
+                                <h3>제 차트 한번 봐주시면 감사합니다</h3>
+                                <p><span>21.01.08</span></p>
+                                <!-- 답변 완료 -->
+                                <span class="state done">완료</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./mypage_contact_detail.html">
+                                <h3>코린이 질문드립니다!</h3>
+                                <p><span>21. 01. 12</span></p>
+                                <span class="state done">완료</span>
+                            </a>
+                        </li>
+                    </ul><!--//board_list-->
+
+                    <!-- 
+                        목록이 없을 때
+                        board_list / page-box 숨기고
+                        board_none 보여주기
+
+                        <div class="board_none">
+                            <span></span>
+                            <h3>현재까지 등록된 문의글이 없습니다.</h3>
+                            <p>1:1 문의 서비스를 이용해보세요.</p>
+                        </div> 
+                    -->
+                </article>
+                
+                <article class="box-t">
+                    <ol class="page-box">
+                        <li><a href="#" class="page-icon page-first">맨 처음 페이지로 가기</a></li>
+                        <li><a href="#" class="page-icon page-prev">이전 페이지로 가기</a></li>
+                        <li><a href="#" class="active">1</a></li>
+                        <li><a href="#">2</a></li>
+                        <li><a href="#">3</a></li>
+                        <li><a href="#">4</a></li>
+                        <li><a href="#">5</a></li>
+                        <li><a href="#" class="page-icon page-next">다음 페이지로 가기</a></li>
+                        <li><a href="#" class="page-icon page-last">맨 끝 페이지로 가기</a></li>
+                    </ol><!--page-box-->
+                </article>
+            </section>
+        </main>
+
+        <a href="#" class="board_write">문의</a>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>

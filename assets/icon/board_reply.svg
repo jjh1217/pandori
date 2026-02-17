@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="clip-board_addition">
+      <rect width="128" height="128"/>
+    </clipPath>
+  </defs>
+  <g id="board_addition" clip-path="url(#clip-board_addition)">
+    <g id="그룹_52" data-name="그룹 52" transform="translate(0)">
+      <path id="패스_147" data-name="패스 147" d="M0,0H128V128H0Z" fill="none"/>
+      <path id="패스_148" data-name="패스 148" d="M3,89.425l6.933-20.8C-2.461,50.294,2.327,26.639,21.132,13.3S66.948,1.052,84.308,15.86s19.706,38.752,5.486,56S49.182,94.343,28.067,84.092L3,89.425" transform="translate(13 17.242)" fill="none" stroke="#ccc" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+      <line id="선_163" data-name="선 163" transform="translate(64 64)" fill="none" stroke="#ccc" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+      <line id="선_164" data-name="선 164" y2="0.053" transform="translate(42.667 64)" fill="none" stroke="#ccc" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+      <line id="선_165" data-name="선 165" y2="0.053" transform="translate(85.333 64)" fill="none" stroke="#ccc" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+    </g>
+  </g>
+</svg>

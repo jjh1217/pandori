@@ -1,0 +1,472 @@
+@media(min-width: 768px) {
+    /* main */
+    .main_cate h3 {font-size: 1.2rem;}
+    .main_cate h2 {
+        padding: 8px 0 40px;
+        font-size: 1.8rem;
+    }
+    .main_cate ul {width: 90%;}
+    .main_cate li a {
+        padding-top: 44px;
+        font-size: 1.1rem;
+        background-size: 36px;
+    }
+    .main_chart .pan_list {
+        gap: 0 32px;
+        width: 240%;
+    }
+    .main_link {padding: 40px 0 36px;}
+    .main_link h3 {font-size: 1.2rem;}
+    .main_link p {
+        padding: 8px 0 24px;
+        font-size: 1.1rem;
+    }
+    .main_link ul {column-gap: 24px;}
+    .main_link li {
+        width: 60px;
+        height: 60px;
+    }
+
+    /* login */
+    .login_find {column-gap: 28px;}
+    .login_find a {font-size: 1.1rem;}
+    .login_find a.line::after {right: -14px;}
+
+    /* search */
+    .search_option ul {
+        gap: 12px;
+        padding-top: 8px;
+    }
+    .search_option li a {
+        padding: 12px 24px;
+        font-size: 1.2rem;
+    }
+
+    /* result */
+    .result_box > span {
+        width: 120px;
+        height: 120px;
+    }
+    .result_box h3 {
+        padding: 32px 0 16px;
+        font-size: 2rem;
+    }
+    .result_box p {font-size: 1.2rem;}
+
+    /* terms */
+    .terms_box p {font-size: 1.2rem;}
+
+    /* mypage */
+    .my_history {row-gap: 48px;}
+    .my_history li a {
+        padding-left: 44px;
+        font-size: 1.2rem;
+        background-size: 32px;
+    }
+    .my_account {
+        column-gap: 20px;
+        right: 60px;
+        bottom: 48px;
+    }
+    .my_account span {font-size: 1.1rem;}
+
+    /* mypage - info */
+    .my_img {
+        margin-bottom: 48px;
+    }
+    .my_img > div {
+        width: 108px;
+        height: 100%;
+        padding: 8px;
+    }
+    .my_img > label {
+        padding-left: 132px;
+        font-size: 1.5rem;
+        line-height: 108px;
+        background-size: 108px;
+    }
+
+    /* mypage - lecture */
+    .my_lecture li {
+        row-gap: 24px;
+        padding: 24px 0;
+    }
+    .my_lectureInfo {
+        grid-template-columns: 128px 1fr;
+        column-gap: 24px;
+    }
+    .my_lectureInfo > div {row-gap: 12px;}
+    .my_lectureInfo h4 span {font-size: 1.1rem;}
+    .my_lectureInfo h3 {font-size: 1.3rem;}
+    .my_lectureInfo p span {font-size: 1.1rem;}
+    .my_lectureBtn {column-gap: 16px;}
+    .my_lectureBtn * {
+        font-size: 1.1rem;
+        line-height: 52px;
+    }
+
+    /* pan - filter */
+    .pan_filter {margin-bottom: 24px;}
+    .pan_filter li h3 {font-size: 1.1rem;}
+    .pan_filter li h3 span {padding: 0 2px 0 4px;}
+    .filter_tit {
+        padding-right: 32px;
+        font-size: 1.1rem;
+        background-size: 26px;
+    }
+    .filter_box {top: 36px;}
+    .filter_box a {
+        padding: 6px 0;
+        font-size: 1.1rem;
+    }
+
+    /* pan - title */
+    .pan_titS {
+        margin-bottom: 24px;
+        font-size: 1.3rem;
+    }
+    .pan_titS > span {font-size: 1.1rem;}
+    .pan_titL {
+        margin-bottom: 32px;
+        font-size: 1.5rem;
+        background-size: 32px;
+    }
+
+    /* pan - txt */
+    .pan_txt {font-size: 1.1rem;}
+
+    /* pan - list */
+    .pan_list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 48px;
+    }
+    .pan_list a > img {margin-bottom: 12px;}
+    .pan_list a > h4 {
+        margin-bottom: 4px;
+        font-size: 1rem;
+    }
+    .pan_list a > h3 {font-size: 1.1rem;}
+    .pan_list a > p {font-size: .9rem;}
+    .pan_list a > div {
+        padding-top: 12px;
+        margin-top: 16px;
+    }
+    .pan_list a > div p {font-size: .9rem;}
+    .pan_list a > div p.c-blue {font-size: 1.2rem;}
+
+    /* pan - small */
+    .pan_small {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px;
+    }
+    .pan_small li > a {
+        grid-template-columns: 120px 1fr;
+        column-gap: 16px;
+    }
+    .pan_small a > img {height: 88px;}
+    .pan_small a > div h3 {font-size: 1.1rem;}
+    .pan_small a > div p {font-size: 1rem;}
+
+    /* pan - other */
+    .pan_other ul {row-gap: 12px;}
+    .pan_other li > *{
+        padding-left: 22px;
+        font-size: 1.2rem;
+    }
+    .pan_other li > *::after {
+        top: 16px;
+        width: 10px;
+    }
+
+    /* pan - detail */
+    .pan_detail > img {margin-bottom: 24px;}
+    .pan_detail > iframe {
+        height: 380px;
+        margin-bottom: 24px;
+    }
+    .pan_detail > h4 {
+        margin-bottom: 4px;
+        font-size: 1.2rem;
+    }
+    .pan_detail > h3 {font-size: 1.5rem;}
+    .pan_detail > p {
+        padding-top: 24px;
+        font-size: 1.1rem;
+    }
+    .pan_detail > div {
+        padding-top: 20px;
+        margin-top: 24px;
+    }
+    .pan_detail > div p {font-size: 1.2rem;}
+    .pan_detail > div p.c-blue {font-size: 1.5rem;}
+
+    /* space between - list */
+    .sb_list {row-gap: 20px;}
+    .sb_list li.line {padding-top: 20px;}
+    .sb_list li p {font-size: 1.2rem;}
+
+    /* board - list*/
+    .board_list a {padding: 24px 56px 24px 0;}
+    .board_list a h3 {font-size: 1.2rem;}
+    .board_list a p {
+        column-gap: 20px;
+        padding-top: 12px;
+    }
+    .board_list a p span {
+        font-size: 1.1rem;
+        background-size: 22px;
+    }
+    .board_list a .heart {padding-left: 26px;}
+    .board_list a .eyes {
+        padding-left: 30px;
+        background-size: 26px;
+        background-position-y: 1px;
+    }
+    .board_list a .reply {padding-left: 26px;}
+    .board_list .state {font-size: 1.2rem;}
+    .board_acco a {background-size: 36px;}
+    .board_acco li > div {
+        padding: 24px 0;
+        font-size: 1.1rem;
+    }
+    .board_none {padding: 68px 0;}
+    .board_none span {
+        width: 88px;
+        height: 88px;
+        margin-bottom: 32px;
+    }
+    .board_none h3 {
+        margin-bottom: 8px;
+        font-size: 1.2rem;
+    }
+    .board_none p {font-size: 1.1rem;}
+
+    /* borad - detail */
+    .board_detail > div {
+        padding-right: 88px;
+        margin-bottom: 40px;
+    }
+    .board_detail > div h4 {
+        margin-bottom: 4px;
+        font-size: 1.2rem;
+    }
+    .board_detail > div h3 {
+        margin-bottom: 12px;
+        font-size: 1.5rem;
+    }
+    .board_detail > div p {column-gap: 28px;}
+    .board_detail > div p span {font-size: 1.1rem;}
+    .board_detail > div .line::after {right: -14px;}
+    .board_detail > div .heart {
+        width: 68px;
+        height: 68px;
+        background-size: 40px;
+    }
+    .board_detail > img {margin-bottom: 24px;}
+    .board_detail > p {
+        margin-bottom: 48px;
+        font-size: 1.1rem;
+    }
+    .board_detail > ul li {column-gap: 16px;}
+    .board_detail > ul li * {font-size: 1.1rem;}
+
+    /* board - form */
+    .board_form {padding: 80px 0 304px;}
+    .board_form input {
+        height: 60px;
+        padding: 0 12px 16px;
+        font-size: 1.2rem;
+    }
+    .board_form textarea {
+        padding: 0 12px 48px;
+        font-size: 1.2rem;
+    }
+
+    /* board - form file */
+    .board_file {width: 600px;}
+    .board_file ul {column-gap: 16px;}
+    .board_file label {background-size: 48px;}
+    .board_file span {
+        right: -10px;
+        top: -10px;
+        width: 28px;
+        height: 28px;
+        background-size: 18px;
+    }
+
+    /* reply */
+    .reply_box {padding-bottom: 80px;}
+    .reply_box li {
+        grid-template-columns: 68px 1fr auto;
+        padding: 24px 60px;
+    }
+    .reply_box li > img {padding-right: 12px;}
+    .reply_box li > h3 {font-size: 1.2rem;}
+    .reply_box li > span {font-size: 1.1rem;}
+    .reply_box li > p {
+        padding: 12px 0 8px;
+        font-size: 1.1rem;
+    }
+    .reply_box li > div {column-gap: 12px;}
+    .reply_box li > div * {font-size: 1rem;}
+
+    /* reply - form */
+    .reply_form input,
+    .reply_form a {
+        padding: 0 48px;
+        font-size: 1.2rem;
+        line-height: 80px;
+    }
+    .reply_update input {padding-left: 60px;}
+    .reply_update button {
+        width: 60px;
+        height: 80px;
+        background-size: 28px;
+    }
+
+    /* complete */
+    .complete_box {padding-bottom: 60px;}
+    .complete_box span {
+        width: 120px;
+        height: 120px;
+        margin: 0 auto 32px;
+    }
+    .complete_box p {font-size: 1.3rem;}
+    .complete_box h3 {font-size: 1.8rem;}
+
+    /* receipt */
+    .receipt_wrap {padding: 96px 48px 0;}
+    .receipt_box {padding-bottom: 180px;}
+    .receipt_tit {
+        padding: 60px 0;
+        border-bottom: 8px dotted #111;
+    }
+    .receipt_tit::before,
+    .receipt_tit::after {
+        bottom: -28px;
+        width: 48px;
+        height: 48px;
+    }
+    .receipt_tit::before {left: -24px;}
+    .receipt_tit::after {right: -24px;}
+    .receipt_tit h3 {font-size: 2.2rem;}
+    .receipt_tit p {
+        padding: 8px 0;
+        font-size: 1.3rem;
+    }
+
+    /* chart - category */
+    .chart_cate {padding-bottom: 109px;}
+    .chart_cate ul {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+    }
+    .chart_cate li a {
+        padding: 24px 0;
+        box-shadow: 4px 4px 20px rgba(0, 0, 0, .1);
+    }
+    .chart_cate li a img {width: 80px;}
+    .chart_cate li a h3 {
+        padding: 12px 0 4px;
+        font-size: 1.2rem;
+    }
+    .chart_cate li a p {font-size: 1.1rem;}
+    .chart_cate li > span {background-size: 48px;}
+    .chart_cate .btn-box {
+        column-gap: 32px;
+        padding: 24px 60px;
+    }
+    .chart_cate .btn-box p span {font-size: 1rem;}
+    .chart_cate .btn-box p span:nth-of-type(2) {font-size: 1.2rem;}
+
+    /* chart - membership - category */
+    .member_cate {row-gap: 32px;}
+    .member_date {grid-template-columns: 1fr 128px;}
+    .member_date > div {padding: 24px 0;}
+    .member_date > div p span {font-size: 1.2rem;}
+    .member_date > div p .t-line {
+        margin-right: 12px;
+        font-size: 1.1rem;
+    }
+    .member_date > div h3 {font-size: 1.3rem;}
+    .member_date > div h2 {
+        padding: 8px 0 14px;
+        font-size: 2rem;
+    }
+    .member_date > div h4 {font-size: 1.1rem;}
+    .member_date > p {background-size: 44px;}
+    .member_date > p::before,
+    .member_date > p::after {
+        left: -16px;
+        width: 29px;
+        height: 29px;
+    }
+    .member_date > p::before {top: -16px;}
+    .member_date > p::after {bottom: -16px;}
+    .member_date.active > span::before,
+    .member_date.active > span::after {
+        left: -18px;
+        width: 30px;
+        height: 30px;
+    }
+    .member_date.active > span::before {top: -19px;}
+    .member_date.active > span::after {bottom: -19px;}
+
+    /* chart - membership - payment */
+    .member_date.pay {grid-template-columns: 1fr 148px;}
+    .member_date.pay > div {padding: 40px 0;}
+    .member_date.pay > p {border-left: 6px dotted #FFF;}
+    .member_date.pay > p::before,
+    .member_date.pay > p::after {
+        left: -19px;
+        width: 32px;
+        height: 32px;
+    }
+    .member_date.pay > p::before {top: -17px;}
+    .member_date.pay > p::after {bottom: -17px;}
+    .member_date.pay > p span {
+        padding: 18px;
+        border: 2px solid #FFF;
+        font-size: 1rem;
+    }
+
+    /* lecture - detail */
+    .lecture_price {padding-top: 32px;}
+    .lecture_price li {padding: 24px 0;}
+    .lecture_price li h3 {
+        margin-bottom: 8px;
+        font-size: 1.1rem;
+    }
+    .lecture_price li p {
+        font-size: 1.2rem;
+    }
+    .lecture_price li:nth-of-type(3) p {font-size: 1.5rem;}
+    .lecture_guide li {
+        padding-top: 80px;
+        border-color: #CCC;
+        background-size: 68px;
+    }
+    .lecture_guide li::after {
+        right: -10px;
+        width: 18px;
+        height: 18px;
+    }
+    .lecture_guide li p {font-size: 1.2rem;}
+
+    /* lecture - payment */
+    .lecture_account h3 {
+        margin-bottom: 16px;
+        font-size: 1.2rem;
+    }
+}
+
+@media(min-width: 1024px) {
+    /* main */
+    .main_chart .pan_list {width: 180%;}
+
+    /* pan - detail */
+    .pan_detail > iframe {height: 532px;}
+
+    /* chart - category */
+    .chart_cate ul {grid-template-columns: repeat(4, 1fr);}
+}

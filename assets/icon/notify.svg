@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="clip-notify">
+      <rect width="128" height="128"/>
+    </clipPath>
+  </defs>
+  <g id="notify" clip-path="url(#clip-notify)">
+    <g id="그룹_39" data-name="그룹 39">
+      <path id="패스_131" data-name="패스 131" d="M0,0H128V128H0Z" fill="none"/>
+      <path id="패스_132" data-name="패스 132" d="M36,13.667a10.667,10.667,0,1,1,21.333,0,37.333,37.333,0,0,1,21.333,32v16a21.333,21.333,0,0,0,10.667,16H4a21.333,21.333,0,0,0,10.667-16v-16A37.333,37.333,0,0,1,36,13.667" transform="translate(17.333 13)" fill="none" stroke="#333" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+      <path id="패스_133" data-name="패스 133" d="M9,17v5.333a16,16,0,0,0,32,0V17" transform="translate(39 73.667)" fill="none" stroke="#333" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+    </g>
+  </g>
+</svg>

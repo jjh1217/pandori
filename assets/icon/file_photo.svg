@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="사각형_142" data-name="사각형 142" width="128" height="128"/>
+    </clipPath>
+  </defs>
+  <g id="my_page___image_1" data-name="my page _ image – 1" clip-path="url(#clip-path)">
+    <g id="그룹_117" data-name="그룹 117" transform="translate(0 10)">
+      <path id="패스_162" data-name="패스 162" d="M0,0H128V108H0Z" fill="none"/>
+      <path id="패스_163" data-name="패스 163" d="M15.444,20.25h6.223c6.872,0,12.444-4.85,12.444-10.833C34.11,6.425,36.9,4,40.333,4H77.667C81.1,4,83.89,6.425,83.89,9.417c0,5.983,5.571,10.833,12.444,10.833h6.223C109.429,20.25,115,25.1,115,31.083v48.75c0,5.983-5.571,10.833-12.444,10.833H15.444C8.571,90.666,3,85.816,3,79.833V31.083C3,25.1,8.571,20.25,15.444,20.25" transform="translate(5.5 6.5)" fill="none" stroke="#999" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+      <circle id="타원_53" data-name="타원 53" cx="14" cy="14" r="14" transform="translate(50.5 44.5)" fill="none" stroke="#999" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+    </g>
+  </g>
+</svg>

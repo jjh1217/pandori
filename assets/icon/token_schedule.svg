@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="clip-Schedule_">
+      <rect width="128" height="128"/>
+    </clipPath>
+  </defs>
+  <g id="Schedule_" data-name="Schedule " clip-path="url(#clip-Schedule_)">
+    <g id="그룹_47" data-name="그룹 47">
+      <path id="패스_138" data-name="패스 138" d="M0,0H128V128H0Z" fill="none"/>
+      <rect id="사각형_74" data-name="사각형 74" width="98.201" height="24.55" rx="2" transform="translate(17.524 18.413)" fill="none" stroke="#999" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+      <path id="패스_139" data-name="패스 139" d="M5,9.421V61.333A10.667,10.667,0,0,0,15.667,72H69A10.667,10.667,0,0,0,79.667,61.333V9.421" transform="translate(21.667 34.667)" fill="none" stroke="#999" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+      <line id="선_153" data-name="선 153" x2="30.688" transform="translate(48.212 67.513)" fill="none" stroke="#999" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+    </g>
+  </g>
+</svg>

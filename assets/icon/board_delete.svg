@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="clip-writing_delete">
+      <rect width="128" height="128"/>
+    </clipPath>
+  </defs>
+  <g id="writing_delete" clip-path="url(#clip-writing_delete)">
+    <g id="그룹_134" data-name="그룹 134">
+      <path id="패스_191" data-name="패스 191" d="M0,0H128V128H0Z" fill="none"/>
+      <line id="선_236" data-name="선 236" x2="86" transform="translate(21 37)" fill="none" stroke="#333" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+      <line id="선_237" data-name="선 237" y2="32" transform="translate(53 59)" fill="none" stroke="#333" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+      <line id="선_238" data-name="선 238" y2="32" transform="translate(75 59)" fill="none" stroke="#333" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+      <path id="패스_192" data-name="패스 192" d="M5,7l5.333,64A10.667,10.667,0,0,0,21,81.667H63.667A10.667,10.667,0,0,0,74.333,71L79.667,7" transform="translate(21.667 30.333)" fill="none" stroke="#333" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+      <path id="패스_193" data-name="패스 193" d="M9,24.333v-16A5.333,5.333,0,0,1,14.333,3H35.667A5.333,5.333,0,0,1,41,8.333v16" transform="translate(39 13)" fill="none" stroke="#333" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+    </g>
+  </g>
+</svg>

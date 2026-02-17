@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="clip-Purchase_payment">
+      <rect width="128" height="128"/>
+    </clipPath>
+  </defs>
+  <g id="Purchase_payment" clip-path="url(#clip-Purchase_payment)">
+    <g id="그룹_119" data-name="그룹 119" transform="translate(-2958.958 -320.568)">
+      <path id="패스_166" data-name="패스 166" d="M3027.8,388.225V408.48a5.4,5.4,0,0,1-5.387,5.388h-35.021A5.4,5.4,0,0,1,2982,408.48V338.9a5.4,5.4,0,0,1,5.388-5.388h35.021a5.4,5.4,0,0,1,5.387,5.388v36.21" transform="translate(0 0)" fill="none" stroke="#777" stroke-linejoin="round" stroke-width="4.5"/>
+      <line id="선_203" data-name="선 203" x2="44.898" transform="translate(2982.898 349.444)" fill="none" stroke="#777" stroke-miterlimit="10" stroke-width="4.5"/>
+      <line id="선_204" data-name="선 204" x2="44.898" transform="translate(2982.898 397.933)" fill="none" stroke="#777" stroke-miterlimit="10" stroke-width="4.5"/>
+      <line id="선_205" data-name="선 205" x2="12.311" transform="translate(2998.612 341.811)" fill="none" stroke="#777" stroke-miterlimit="10" stroke-width="4.5"/>
+      <circle id="타원_60" data-name="타원 60" cx="2.02" cy="2.02" r="2.02" transform="translate(3002.653 403.77)" fill="none" stroke="#777" stroke-miterlimit="10" stroke-width="4.5"/>
+      <path id="패스_167" data-name="패스 167" d="M3069.958,535.312v-5.035s-16.555-10.325-12.4-16.728" transform="translate(-41.263 -99.206)" fill="none" stroke="#777" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5"/>
+      <path id="패스_168" data-name="패스 168" d="M3090.07,472.777s-8.024-6.735-3.114-23.8l-14.845-13.918s-3.143-2.694-.449-5.837c0,0,3.4-5.605,8.658-1.68l23.9,21.435a5.055,5.055,0,0,1,2.013,4.041v34.195" transform="translate(-48.804 -51.048)" fill="none" stroke="#777" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5"/>
+      <path id="패스_169" data-name="패스 169" d="M3113.632,439.9s-.9-11.152-6.735-15.642L3084,404.1" transform="translate(-56.204 -38.895)" fill="none" stroke="#777" stroke-miterlimit="10" stroke-width="4.5"/>
+      <line id="선_206" data-name="선 206" x2="44.898" transform="translate(3020.163 436.545)" fill="none" stroke="#777" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+        <meta name="format-detection" content="telephone=no, address=no, email=no">
+        <title>Pandori</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <span></span>
+        </div><!--//loading-->
+
+        <header>
+            <nav>
+                <a href="javascript:window.history.back();" class="header-prev"></a>
+                <h2>비밀번호 변경</h2>
+                <a href="./search.html" class="header-search"></a>
+                <span class="header-menu"></span>
+            </nav>
+        </header><!--//header-->
+
+        <div class="menu-wrap">
+            <div class="menu-box">
+                <a href="./mypage.html" class="menu-mypage"></a>
+                <a href="javascript:;" class="menu-close"></a>
+                <div class="menu-profile">
+                    <img src="./assets/icon/my_user.svg" class="프로필이미지">
+                    <div>
+                        <h3 class="t-bold">홍길동님</h3>
+                        <p>dkfeihhebeu12@gmail.com</p>
+                    </div>
+                </div>
+                <div class="menu-ms">
+                    <h3>이용기간 12개월</h3>
+                    <span>멤버십</span>
+                    <p>2021.03.17 ~ 2021.06.17</p>
+                </div>
+                <img src="./assets/img/banner.png" alt="광고배너" class="menu-banner">
+                <ul>
+                    <li><a href="./main.html">홈</a></li>
+                    <li><a href="./chart_category.html">차트분석</a></li>
+                    <li><a href="./news_list.html">코인뉴스</a></li>
+                    <li><a href="./lecture_list.html">코인강의</a></li>
+                    <li><a href="./community.html">자유게시판</a></li>
+                    <li><a href="./notice.html">공지사항</a></li>
+                </ul>
+            </div>
+        </div><!--//menu-wrap-->
+
+        <form action="" autocomplete="off" class="box-ftb" onkeypress="return enterBrakey(event)">
+            <section class="box-tb">
+                <article class="box-lr">
+                    <h2 class="form-tit">
+                        <span class="t-light">엽기팬돌이</span><br>회원 비밀번호 변경
+                    </h2>
+                    <div class="form-box">
+                        <!-- 
+                            에러 상태
+                            form-group 에 error 클래스 추가
+                        -->
+                        <div class="form-group user_psw">
+                            <input type="password" placeholder="기존 비밀번호">
+                            <button type="button" class="psw-view"></button>
+                        </div>
+                        <div class="form-group user_pswNew">
+                            <input type="password" placeholder="새로운 비밀번호">
+                            <button type="button" class="psw-view"></button>
+                        </div>
+                        <div class="form-group user_pswChk">
+                            <input type="password" placeholder="새로운 비밀번호 확인">
+                            <button type="button" class="psw-view"></button>
+                        </div>
+                        <div class="pan_other">
+                            <ul>
+                                <li><p>6-16자의 영문 대/소문자, 숫자, 특수기호 조합 사용할 수 있습니다.</p></li>
+                                <li><p>생년월일, 전화번호 등 개인정보와 관련된 숫자, 연속된 숫자, 연속된 키보드배열과 같이 쉬운 비밀번호는 타인이 쉽게 알아낼 수 있으니 사용을 자제해 주세요.</p></li>
+                                <li><p>비밀번호는 주기적으로 변경해 주세요.</p></li>
+                            </ul>
+                        </div>
+                    </div><!--//form-box-->
+                </article>
+            </section>
+            
+            <script src='https://www.google.com/recaptcha/api.js'></script>
+            <div class="g-wrap">
+                <div class="g-box">
+                    <div class="g-recaptcha" style="transform-origin: left top;" data-sitekey="6Lc6nQAVAAAAAE734MfFK-KwAaxR5QDbjoVgcuZa"></div>
+                </div>
+            </div>
+
+            <div class="btn-box">
+                <button type="button" class="btn confirm-open">확인</button>
+            </div>
+
+            <!-- 에러 메세지 -->
+            <div class="error-wrap">
+                <div>
+                    <span></span>
+                    <p>에러 발생 시 보여주는 에러 메세지입니다.</p>
+                </div>
+            </div><!--//error-wrap-->
+
+            <!-- 확인 모달 -->
+            <div class="confirm-modal">
+                <div class="confirm-box last">
+                    <h3>비밀번호를 변경 하시겠습니까?</h3>
+                    <p>변경된 비밀번호는 타인에게 노출되지 않도록<br>주의해주세요.</p>
+                    <div class="confirm-btn">
+                        <button type="button" class="confirm-cancel">취소</button>
+                        <button type="button" class="confirm-done">확인</button>
+                    </div>
+                </div>
+                <div class="confirm-box gate">
+                    <h3></h3>
+                    <p></p>
+                    <div class="confirm-btn full">
+                        <span class="confirm-done">확인</span>
+                    </div>
+                </div>
+            </div><!--//confirm-modal-->
+        </form>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>

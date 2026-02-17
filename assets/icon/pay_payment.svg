@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="clip-Purchase_payment_1">
+      <rect width="128" height="128"/>
+    </clipPath>
+  </defs>
+  <g id="Purchase_payment_1" data-name="Purchase_payment – 1" clip-path="url(#clip-Purchase_payment_1)">
+    <g id="그룹_120" data-name="그룹 120" transform="translate(-3478.547 -1719.328)">
+      <path id="패스_170" data-name="패스 170" d="M3573.725,1776.274h7.3a5.771,5.771,0,0,0,5.753-5.753v-28.767a5.771,5.771,0,0,0-5.753-5.753h-75.273a5.771,5.771,0,0,0-5.754,5.753v28.767a5.771,5.771,0,0,0,5.754,5.753h7.407" transform="translate(0.001 0)" fill="none" stroke="#777" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5"/>
+      <line id="선_207" data-name="선 207" x2="86.217" transform="translate(3500.562 1756.136)" fill="none" stroke="#777" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5"/>
+      <path id="패스_171" data-name="패스 171" d="M3587.595,1778v74.794l-11.168-8.151-9.373,8.151-9.565-8.521-9.86,8.521-10.036-8.63-9.884,8.63V1778" transform="translate(-14.101 -21.863)" fill="none" stroke="#777" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5"/>
+      <line id="선_208" data-name="선 208" x1="38.897" transform="translate(3524.87 1775.314)" fill="none" stroke="#777" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5"/>
+      <line id="선_209" data-name="선 209" x1="38.897" transform="translate(3524.87 1792.095)" fill="none" stroke="#777" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5"/>
+      <line id="선_210" data-name="선 210" x1="38.897" transform="translate(3524.87 1808.876)" fill="none" stroke="#777" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5"/>
+    </g>
+  </g>
+</svg>

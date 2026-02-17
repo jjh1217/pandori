@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="clip-main_코인뉴스">
+      <rect width="128" height="128"/>
+    </clipPath>
+  </defs>
+  <g id="main_코인뉴스" clip-path="url(#clip-main_코인뉴스)">
+    <g id="그룹_46" data-name="그룹 46">
+      <rect id="사각형_74" data-name="사각형 74" width="81" height="75" rx="12" transform="translate(38 37)"/>
+      <path id="사각형_75" data-name="사각형 75" d="M15,0H70A15,15,0,0,1,85,15V96a0,0,0,0,1,0,0H15A15,15,0,0,1,0,81V15A15,15,0,0,1,15,0Z" transform="translate(11 16)" fill="#949494"/>
+      <path id="패스_137" data-name="패스 137" d="M836,398h13.41S836,396.04,836,382.991s-11.662,9.654-11.662,9.654Z" transform="translate(-740 -286)" fill="#949494"/>
+    </g>
+    <rect id="사각형_76" data-name="사각형 76" width="55" height="17" rx="8.5" transform="translate(26 35)"/>
+    <rect id="사각형_77" data-name="사각형 77" width="55" height="10" rx="5" transform="translate(26 62)"/>
+    <rect id="사각형_78" data-name="사각형 78" width="55" height="10" rx="5" transform="translate(26 84)"/>
+  </g>
+</svg>

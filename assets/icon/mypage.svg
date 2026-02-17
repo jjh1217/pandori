@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="clip-my_page">
+      <rect width="128" height="128"/>
+    </clipPath>
+  </defs>
+  <g id="my_page" data-name="my page" clip-path="url(#clip-my_page)">
+    <g id="그룹_21" data-name="그룹 21">
+      <path id="패스_14" data-name="패스 14" d="M0,0H128V128H0Z" transform="translate(0 0)" fill="none"/>
+      <g id="그룹_20" data-name="그룹 20" transform="translate(25.413 18.349)">
+        <circle id="타원_10" data-name="타원 10" cx="26.287" cy="26.287" r="26.287" transform="translate(14.274)" fill="none" stroke="#333" stroke-linecap="round" stroke-miterlimit="10" stroke-width="6"/>
+        <path id="패스_40" data-name="패스 40" d="M.5,61.121a41.121,41.121,0,1,1,82.243,0" transform="translate(-0.5 33.058)" fill="none" stroke="#333" stroke-linecap="round" stroke-miterlimit="10" stroke-width="6"/>
+      </g>
+    </g>
+    <text id="MY" transform="translate(68 115)" fill="#333" font-size="27" font-family="Poppins-SemiBold, Poppins" font-weight="600"><tspan x="-20.722" y="0">MY</tspan></text>
+  </g>
+</svg>

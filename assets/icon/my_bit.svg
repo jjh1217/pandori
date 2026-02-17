@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="clip-my_page___Token_sale">
+      <rect width="128" height="128"/>
+    </clipPath>
+  </defs>
+  <g id="my_page___Token_sale" data-name="my page _ Token sale" clip-path="url(#clip-my_page___Token_sale)">
+    <g id="그룹_115" data-name="그룹 115">
+      <path id="패스_159" data-name="패스 159" d="M0,0H128V128H0Z" fill="none"/>
+      <path id="패스_160" data-name="패스 160" d="M6,6H48.667a16,16,0,0,1,0,32,16,16,0,0,1,0,32H6" transform="translate(26 26)" fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+      <line id="선_189" data-name="선 189" y2="64" transform="translate(43 32)" fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+      <line id="선_190" data-name="선 190" x2="32" transform="translate(43 64)" fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+      <line id="선_191" data-name="선 191" y2="16" transform="translate(48 16)" fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+      <line id="선_192" data-name="선 192" y2="16" transform="translate(69 16)" fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+      <line id="선_193" data-name="선 193" y2="16" transform="translate(48 96)" fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+      <line id="선_194" data-name="선 194" y2="16" transform="translate(69 96)" fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+    </g>
+  </g>
+</svg>
